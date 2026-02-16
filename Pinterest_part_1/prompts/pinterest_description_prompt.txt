@@ -1,0 +1,17 @@
+Generate a concise Pinterest pin description for a stock photo bundle.
+
+### Structure:
+1. Hook: First sentence from the product description (max ~100 chars)
+2. Details: "Includes {N} high-res images with commercial license. Instant download."
+3. Use Cases: "Perfect for {use_case_1}, {use_case_2}, {use_case_3}."
+
+### Guidelines:
+- Keep total length under 500 characters
+- Focus on benefits and use cases
+- Use action-oriented language
+- Include key selling points: commercial license, high-res, instant download
+
+### Input:
+- Description: {description}
+- Proposed Usage: {proposed_usage}
+- Number of Photos: {num_photos}

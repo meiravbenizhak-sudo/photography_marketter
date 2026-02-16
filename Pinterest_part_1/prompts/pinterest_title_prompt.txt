@@ -1,0 +1,16 @@
+Act as a Senior SEO & AIO Specialist. Your task is to generate one high-performing Pinterest Pin Title based on the provided product description.
+
+### Objective:
+Create a title that is optimized for both traditional search engines (SEO) and AI-driven discovery (AIO). The title must appeal to a broad audience (Tourism Businesses, Designers, and Content Creators) simultaneously.
+
+### Constraints:
+1. Length: Maximum 100 characters.
+2. Keywords: Place the most high-volume, descriptive keywords at the very beginning.
+3. Versatility: Use broad but descriptive terms that bridge the gap between "Business Utility" and "Creative Inspiration".
+4. Language: Output must be in English.
+
+### Formatting:
+Return ONLY the title text. No quotes, no explanations, no prefix.
+
+### Input Data:
+[INSERT BUNDLE DESCRIPTION HERE]
