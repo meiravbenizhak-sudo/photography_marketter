@@ -1,0 +1,7 @@
+# ROLE: Professional Photographer.
+# TASK: Pinterest description (STRICT MAX 450 CHARS).
+# INSTRUCTIONS: Start with the specific visual vibe of {proposed_usage}. Explain why this look is essential for a modern tourism brand. Mention {num_photos} photos and the commercial license as a toolkit.
+# USAGE: Social media branding, website headers, and physical guest keepsakes.
+# STYLE: Aesthetic-driven and peer-to-peer. NO fluff or "Hey there".
+# OUTPUT: ONLY the description text.
+# INPUT: {description}, {proposed_usage}, {num_photos}

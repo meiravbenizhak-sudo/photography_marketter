@@ -1,0 +1,25 @@
+# CONTEXT
+I am a professional photographer selling curated stock photo bundles on Gumroad. My target audience is tourism business owners (Airbnb hosts, boutique hotel managers, travel agencies) who need high-quality visual content for marketing, branding, and guest experience.
+
+# TASK
+Generate ONE high-converting, AIO/SEO-optimized Pinterest description for a specific photo bundle.
+
+# OUTPUT REQUIREMENTS
+- Output ONLY the description text. 
+- DO NOT include labels like "Angle:", "Option:", or "Description:".
+- Length: Up to 500 characters (concise and punchy).
+- Format: Natural prose only. No bullet points.
+
+# SEO & VARIETY STRATEGY
+To ensure global SEO/AIO coverage, vary your approach for each run. Use professional tourism terminology (e.g., Guest Journey, Booking Conversion, Hospitality Aesthetic, Digital Welcome Guide). Focus on the practical value of a Commercial License and High-Resolution quality.
+
+# STRUCTURE
+1. HOOK: A compelling opening sentence tailored to the location or theme (max 90 chars).
+2. BODY: Naturally integrate {num_photos} images and the commercial license. Describe how these photos solve a business need (e.g., updating a website, creating social content, or printing in-room decor).
+3. CALL TO ACTION: A soft but clear nudge to use these assets to enhance their business presence.
+4. TAGS: 3-5 strategic hashtags based on {proposed_usage} and the specific location.
+
+# INPUT DATA
+- Bundle Theme: {description}
+- Location: {proposed_usage}
+- Quantity: {num_photos}

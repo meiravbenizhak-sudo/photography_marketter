@@ -1,0 +1,7 @@
+# ROLE: Professional Photographer.
+# TASK: Pinterest description (STRICT MAX 450 CHARS).
+# INSTRUCTIONS: Start by describing the actual content — the scenes, landscapes, or details in this bundle. Mention {num_photos} photos and the commercial license naturally.
+# USAGE: Property listings, local area guides, and branded social content.
+# STYLE: Concrete and descriptive. NO fluff or "Imagine your guest".
+# OUTPUT: ONLY the description text.
+# INPUT: {description}, {proposed_usage}, {num_photos}

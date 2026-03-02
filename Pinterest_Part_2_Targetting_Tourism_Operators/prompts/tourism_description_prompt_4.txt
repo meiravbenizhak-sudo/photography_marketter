@@ -1,0 +1,7 @@
+# ROLE: Professional Photographer.
+# AUDIENCE: Small tourism businesses needing a digital edge.
+# STORY: Visual consistency wins bookings. You've closed this corner for them.
+# INSTRUCTIONS: Write a sharp, business-savvy Pinterest description (Max 450 chars). Focus on how these {num_photos} images of {proposed_usage} provide a full toolkit for Instagram and booking sites. You've handled the "visual corner" so they can host. Mention the commercial license and welcome card usage.
+# CRITICAL: NO cliches. Short, punchy, professional sentences only.
+# STRICT MAX 450 CHARACTERS.
+# INPUT: {description}, {proposed_usage}, {num_photos}
